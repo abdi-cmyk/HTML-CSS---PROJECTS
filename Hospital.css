@@ -1,0 +1,156 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* header */
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1F2B6C;
+    color: white;
+    height: 80px;
+    padding: 0 50px;
+}
+.navbar{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin-right: 200px;
+    cursor: pointer;
+}
+
+/* home */
+.home{
+    background-image: url(/images/background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+    padding: 100px 50px;
+    line-height: 2;
+    font-size: 30px;
+    color: white;
+}
+
+.home button{
+    width: 100px;
+    height: 40px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    color: #7717D7;
+}
+
+/* emergency */
+.emergency{
+margin-top: 30px;
+}
+.em{
+    display: flex;
+    justify-content: space-between;
+}
+.eme{
+    background-color: #7717D7;
+    color: white;
+    width: 100%;
+    font-size: 30px;
+    padding: 200px 50px;
+        line-height: 2;
+}
+.eme button{
+    width: 100px;
+        height: 40px;
+        font-weight: bold;
+        border: none;
+        border-radius: 5px;
+        color: #7717D7;
+}
+
+/* facility */
+.facility{
+    margin: 30px;
+
+}
+.fac{
+    display: flex;
+    justify-content: space-between;
+}
+.faci{
+    width: 100%;
+        font-size: 30px;
+        padding: 40px 50px;
+        line-height: 1.5;
+}
+.faci button{
+    width: 200px;
+        height: 50px;
+        font-weight: bold;
+        border: none;
+        border-radius: 5px;
+        background-color: #7717D7;
+        color: white;
+      margin-top: 20px;
+}
+
+/* static */
+.static{
+    background-color: #7717D7;
+    color: white;
+    height: 400px;
+    display: flex;
+    gap: 200px;
+}
+.text{
+    padding: 100px 100px;
+    line-height: 2;
+}
+
+/* doctor */
+.doctor{
+    margin: 30px 30px;
+}
+.all{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.title{
+    padding: 100px 0;
+    line-height: 2;
+}
+/* footer */
+footer{
+    background-color: #1F2B6C;
+    color: white;
+    padding: 20px 200px;
+    
+
+}
+.foo{
+    display: flex;
+    justify-content: space-between;
+    line-height: 1.5;
+    
+}
+.ab{
+    width: 30px;
+    height: 30px;
+    background-color: rgb(212, 212, 212);
+    border-radius: 20px;
+    margin-top: 10px;
+}
+.con{ 
+    display: flex;
+  fill: white;  
+    
+}
+.icon{
+    width: 20px;
+    height: 20px;
+    display: flex;
+}
+.copy{
+    text-align: center;
+    margin: 10px 0 ;
+}
