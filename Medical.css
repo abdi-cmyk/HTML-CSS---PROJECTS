@@ -1,0 +1,201 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* header */
+.header{
+display: flex;
+justify-content: space-between;
+align-items: center;
+height: 50px;
+padding: 30px;
+}
+
+.logo{
+display: flex;
+gap: 10px;
+align-items: center;
+}
+.logo i {
+    font-size: 30px;
+}
+.header ul{
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    font-size: 20px;
+}
+.header button{
+    width: 100px;
+    height: 40px;
+    border: none;
+    background-color: #00A0AA;
+    color: white;
+}
+
+/* home */
+.home{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 150px;
+}
+.qoraal{
+    margin: 150px 100px;
+    font-size: 20px;
+    line-height: 1.5;
+}
+.qoraa{
+    color: #00A0AA;
+}
+.sawir{
+    background-color: #FFC567;
+    border-radius: 20px;
+    height: 480px;
+}
+.home button{
+    margin: 20px 0;
+    width: 100px;
+        height: 40px;
+        border: none;
+        background-color: #00A0AA;
+        color: white;
+}
+
+/* about */
+.abo{
+ padding: 0 100px;
+}
+.abo p{
+    padding-top: 30px;
+}
+.saw{
+    display: flex;
+    justify-content: space-between;
+    margin: 60px 100px;
+}
+
+/* servicee */
+.serv{
+    display: flex;
+    justify-content: space-between;
+    margin: 60px 100px;
+}
+.serv h4{
+    color: #00A0AA;
+}
+.serv button{
+    margin-top: 60px;
+        width: 100px;
+        height: 40px;
+        border: none;
+        background-color: #00A0AA;
+        color: white;
+}
+
+.att{
+    display: flex;
+        justify-content: space-around;
+        margin: 60px 100px;
+}
+.att p{
+    padding-top: 15px;
+}
+
+/* review */
+.review{
+    display: flex;
+        justify-content: space-around;
+        align-items: center;
+        margin: 30px 150px;
+}
+.review img{
+    background-color: #FFC567;
+        border-radius: 20px;
+        height: 300px;
+}
+.icon{
+    width: 30px;
+    border: 1px solid black;
+    border-radius: 15px;
+    height: 30px ;
+}
+.waa h3{
+    font-size: 30px;
+}
+.tit{
+    padding-top: 30px;
+}
+
+
+/* footer */
+footer{
+    background-color: #00A0AA;
+    color: white;
+    margin-top: 80px;
+    
+    
+}
+.foot{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 150px;
+    padding: 50px 0;
+}
+.log{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+.social{
+    display: flex;
+    align-items: center;
+    margin-left: 1000px;
+} 
+.soc{
+    width: 30px;
+    gap: 10px;
+    fill: white;
+}
+.foot p{
+    color: rgb(231, 231, 231);
+    margin-top: 10px;
+}
+
+.for{
+    background: none;
+    border: 1px solid white;
+    width: 200px;
+    height: 40px;
+    margin: 10px 0;
+}
+
+.form input::placeholder{
+    color: white;
+}
+
+
+
+
+/* input in an icon like placeholder */
+
+/* .input-box {
+    position: relative;
+    width: 300px;
+   
+}
+
+.input-box i {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: gray;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 10px 10px 10px 35px;
+} */
