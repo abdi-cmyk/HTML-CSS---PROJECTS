@@ -56,7 +56,16 @@ top: 400px;
 .about{
     margin-top: 100px;
     display: flex;
+    position: relative;
 }
 .us{
     background-color: #2947A9;
+    position: absolute;
+    top: 50px;
+    left: 500px;
+    height: 500px;
+    /* width: 400px; */
+    margin-left: 200px;
+    font-size: 20px;
+    line-height: 2;
 }
