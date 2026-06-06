@@ -1,0 +1,265 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #263640;
+  color: white;
+  height: 60px;
+  padding: 0 50px;
+}
+header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+header ul {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+}
+header button {
+  width: 120px;
+  height: 35px;
+  background-color: #7591a3;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+/* Home */
+.home {
+  background-image: url(/image/bg.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 500px;
+  padding: 100px;
+}
+.home h1 {
+  font-size: 50px;
+}
+.home p {
+  padding: 20px 0;
+  color: #7591a3;
+}
+.home p span {
+  color: black;
+  font-weight: bolder;
+}
+.home button {
+  margin-top: 20px;
+  width: 130px;
+  height: 45px;
+  background-color: #263640;
+  color: white;
+  border: none;
+}
+
+/* Avhievement */
+.achieve {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 60px;
+  padding: 20px;
+}
+.left h1{
+   font-size: 50px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+.achieve p{
+  color: #263640;
+}
+.right {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+
+}
+.card{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Client */
+.client {
+  margin: 100px;
+}
+.client h1 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.all {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 200px;
+  height: 70px;
+  box-shadow: 0 2px 4px #f2f0f0;
+  padding: 0 15px;
+}
+
+/* Branches */
+.branches {
+  display: flex;
+  justify-content: space-between;
+  margin: 100px;
+  align-items: center;
+}
+.w img {
+  width: 300px;
+  height: 300px;
+}
+.w .k {
+  color: #929a9f;
+  padding: 15px 0;
+}
+.btn {
+  display: flex;
+  gap: 10px;
+  color: #ff9900;
+}
+
+/* Build */
+.build {
+  text-align: center;
+}
+.build p {
+  color: #263640;
+  padding-top: 15px;
+  padding-bottom: 30px;
+}
+
+/* Review */
+.review {
+  background-color: #e6f0f4;
+  margin: 100px 0;
+  height: 550px;
+}
+.review h1 {
+  text-align: center;
+  padding: 30px 0;
+}
+.mess {
+  background-image: url(/image/bg\ \ message.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 400px;
+  margin: 0 60px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 100px;
+  padding-top: 80px;
+  font-size: 25px;
+}
+.dad {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 200px;
+  margin-left: 200px;
+  margin-right: 200px;
+  margin-top: -60px;
+}
+.hea {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* Form */
+.form {
+  background-image: url(/image/bg\ input.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 300px;
+  margin: 0 60px;
+  text-align: end;
+  padding: 100px;
+}
+.form h1 {
+  font-size: 50px;
+}
+.form .fom {
+  margin-right: 100px;
+  display: flex;
+  justify-content: end;
+}
+.form input {
+  width: 250px;
+  height: 40px;
+  background-color: white;
+  border: none;
+  padding: 0 20px;
+  border-radius: 3px;
+}
+.form button {
+  width: 130px;
+  height: 40px;
+  background-color: #263640;
+  color: white;
+  border: none;
+}
+
+/* Footer */
+footer {
+  margin-top: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #263640;
+  color: white;
+  height: 250px;
+  padding: 0 50px;
+}
+.foot{
+
+}
+.foot .logo {
+  padding-top: 30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.foot .part1{
+  padding-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.foot .part2{
+  padding-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.foot .copy{
+  padding-top: 30px;
+  color: #D9DBE1;
+}
+.media{
+  margin: 0 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.media p{
+  font-size: 25px;
+  padding-bottom: 20px;
+  padding-top: 30px;
+}
+
