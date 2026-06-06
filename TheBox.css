@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Work Sans", sans-serif;
+}
+
+/* Header */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    padding: 0 100px;
+}
+header h1{
+ font-style: italic;
+ color: #2947A9;
+}
+header ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+header a{
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+}
+
+/* Home */
+.hero{
+    background-image: url(/image/Hero.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 90vh;
+    position: relative;
+}
+.hero h1{
+
+}
+.hero .pos{
+    width: 300px;
+    height: 100px;
+    background-color: #3559C7;
+    color: white;
+    padding: 20px;
+    font-size: 20px;
+position: absolute;
+top: 400px;
+}
+
+/* About Us */
+.about{
+    margin-top: 100px;
+    display: flex;
+}
+.us{
+    background-color: #2947A9;
+}
