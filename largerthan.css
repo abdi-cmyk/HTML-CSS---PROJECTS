@@ -1,0 +1,258 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    padding: 0 60px;
+}
+header ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+header button{
+    width: 100px;
+    height: 40px;
+    background-color: #1D2130;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Home */
+.hero{
+    background-image: url(/image/BG\ Image.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 90vh;
+    width: 100%;
+    padding: 120px 100px;
+}
+.hero h1{
+color: white;
+font-size: 50px;
+}
+.hero button{
+     width: 130px;
+    height: 45px;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 3px;
+    margin: 30px 0;
+}
+
+/* About */
+.about{
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin: 120px 100px;
+}
+.about .text h1{
+    padding: 30px 0;
+    font-size: 40px;
+}
+.about button{
+     width: 130px;
+    height: 45px;
+    background-color: #F2C94C;
+    color: black;
+    border: none;
+    border-radius: 3px;
+    margin: 30px 0;
+}
+
+
+/* Supporters */
+.support{
+margin: 100px;
+}
+.support p{
+font-size: 25px;
+padding-bottom: 20px;
+}
+.support .log{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* What We Do */
+.do img{
+    width: 100%;
+}
+
+
+/* Donate */
+.donate{
+    margin: 100px;
+    background-image: url(/image/hoos.png);
+    background-repeat: no-repeat;
+    height: 400px;
+    border-radius: 20px;
+    padding: 80px 120px;
+}
+.donate h1{
+color: white;
+text-align: center;
+}
+.donate .btn{
+    display: flex;
+    gap: 20px;
+margin:30px 250px ;
+
+}
+.donate .btn1{
+     width: 130px;
+    height: 40px;
+    background-color: #F2C94C;
+    border: none;
+    border-radius: 5px;
+}
+.donate .btn2{
+     width: 100px;
+    height: 40px;
+    background-color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+
+/* Events */
+.event .all{
+    display: flex;
+justify-content: space-between;
+align-items: center;
+margin: 20px 100px;
+}
+.all img{
+    width: 500px;
+}
+
+
+footer{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 30px;
+    line-height: 2;
+    margin-top: 100px;
+}
+.form{
+    display: flex;
+    margin-top: 20px;
+}
+.form input{
+    background: none;
+    border: 1px solid white;
+    width: 250px;
+    height: 40px;
+    border-radius: 3px;
+}
+.form button{
+    width: 100px;
+    height: 40px;
+    background-color: white;
+    border: none;
+    border-radius: 3px;
+    margin-left: -10px;
+}
+
+
+
+
+.menu{
+    display: none;
+}
+@media (max-width:720px){
+    header ul{
+        display: none;
+    }
+    header button{
+        display: none;
+    }
+    header .menu{
+        display: block;
+    }
+
+
+    .hero{
+        padding-left: 50px;
+        padding-top: 60px;
+        height: 300px;
+    }
+    .hero h1{
+        font-size: 21px;
+    }
+
+    .about{
+        flex-direction: column;
+    }
+    .about .text{
+        padding-left: -15px;
+        margin-left: -50px;
+        padding-bottom: 20px;
+        font-size: 10px;
+    }
+    .about .text h1{
+        font-size: 20px;
+    }
+
+    .log{
+        flex-direction: column;
+        gap: 30px;
+        /* display: grid;
+        grid-template-columns: repeat(2 1fr); */
+    }
+
+
+    .donate{
+        margin-left: 0;
+        margin-right: 0;
+        height: 300px;
+    }
+    .donate h1{
+        text-align: end;
+        font-size: 20px;
+    }
+}
+
+
+
+.about .text{
+    animation: a 5s;
+}
+.about img{
+    animation: ab 5s;
+}
+
+
+@keyframes a{
+    from{
+        transform: translate(-1000px);
+    }
+    to{
+        transform: translate(0);
+    }
+}
+
+
+@keyframes ab{
+    from{
+        transform: translate(1000px);
+    }
+    to{
+        transform: translate(0);
+    }
+}
